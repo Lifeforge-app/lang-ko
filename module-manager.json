@@ -1,0 +1,82 @@
+{
+  "title": "모듈 관리자",
+  "description": "LifeForge 인스턴스를 위한 UI 기반 모듈 관리자",
+  "category": "카테고리",
+  "subsections": {
+    "modules": "모듈",
+    "categories": "카테고리"
+  },
+  "buttons": {
+    "uninstall": "제거",
+    "addTranslation": "번역 추가",
+    "addCategory": "카테고리 추가",
+    "add category": "카테고리 추가"
+  },
+  "subsectionTitleAndDesc": {
+    "modules": {
+      "title": "모듈",
+      "description": "LifeForge 인스턴스의 모듈을 설치, 업데이트, 제거합니다"
+    },
+    "categories": {
+      "title": "카테고리",
+      "description": "사이드바 카테고리를 구성하고 재정렬하여 탐색을 사용자 정의합니다"
+    }
+  },
+  "items": {
+    "category": "카테고리"
+  },
+  "inputs": {
+    "categoryKey": "카테고리 키",
+    "translationKey": "번역 키"
+  },
+  "empty": {
+    "category": {
+      "title": "카테고리를 찾을 수 없음",
+      "description": "시작하려면 카테고리를 생성하세요"
+    },
+    "modules": {
+      "title": "설치된 모듈 없음",
+      "description": "레지스트리에서 모듈을 설치하여 LifeForge를 확장하세요"
+    }
+  },
+  "modals": {
+    "category": {
+      "create": "카테고리 생성",
+      "update": "카테고리 업데이트"
+    },
+    "uninstall": {
+      "title": "{{module}}을(를) 제거하시겠습니까?",
+      "description": "이 모듈은 시스템에서 제거되지만 데이터는 보존됩니다. 언제든지 레지스트리에서 다시 설치할 수 있습니다."
+    },
+    "devMode": {
+      "enable": {
+        "title": "개발 모드 활성화",
+        "description": "개발 모드를 활성화하면 이 모듈이 사전 빌드된 번들 대신 소스에서 직접 로드됩니다. 모듈 코드베이스의 변경 사항이 다시 빌드할 필요 없이 즉시 핫 리로드됩니다.\n\n이 모듈을 적극적으로 개발하거나 사용자 정의할 때 사용하세요."
+      },
+      "disable": {
+        "title": "개발 모드 비활성화",
+        "description": "개발 모드를 비활성화하면 사전 빌드된 번들에서 로드하는 방식으로 돌아갑니다. 최신 변경 사항을 포함하도록 모듈을 다시 빌드했는지 확인하세요."
+      }
+    },
+    "translationKey": {
+      "create": "번역 키 생성",
+      "update": "번역 키 업데이트"
+    }
+  },
+  "devMode": {
+    "label": "개발 모드",
+    "enable": "개발 모드 활성화",
+    "disable": "개발 모드 비활성화",
+    "enabled": "{{module}}이(가) 현재 개발 모드입니다",
+    "disabled": "{{module}}이(가) 더 이상 개발 모드가 아닙니다"
+  },
+  "notBuilt": {
+    "label": "빌드되지 않음"
+  },
+  "misc": {
+    "translations": "번역"
+  },
+  "messages": {
+    "categoriesMissingTranslations": "{{count}}개의 카테고리에 번역이 누락되었습니다:"
+  }
+}

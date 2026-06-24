@@ -1,0 +1,448 @@
+{
+  "buttons": {
+    "create": "생성",
+    "update": "업데이트",
+    "edit": "편집",
+    "rename": "이름 변경",
+    "select": "선택",
+    "cancel": "취소",
+    "delete": "삭제",
+    "save": "저장",
+    "copy": "복사",
+    "copied": "복사됨",
+    "previous": "이전",
+    "next": "다음",
+    "print": "인쇄",
+    "remove": "제거",
+    "upload": "업로드",
+    "import": "가져오기",
+    "submit": "제출",
+    "new": "새 {{item}}",
+    "proceed": "진행",
+    "applyFilters": "필터 적용",
+    "retry": "재시도",
+    "refresh": "새로고침",
+    "pin": "고정",
+    "unpin": "고정 해제",
+    "search": "검색",
+    "favourite": "즐겨찾기",
+    "unfavourite": "즐겨찾기 해제",
+    "archive": "보관",
+    "unarchive": "보관 해제",
+    "download": "다운로드",
+    "stop": "중지",
+    "record": "녹음",
+    "overwrite": "덮어쓰기",
+    "adjust": "조정",
+    "downloading": "다운로드 중...",
+    "generate": "생성",
+    "regenerate": "재생성",
+    "confirm": "확인",
+    "goBack": "돌아가기"
+  },
+  "modals": {
+    "deleteConfirmation": {
+      "title": "정말 {{itemName}}을(를) 삭제하시겠습니까?",
+      "desc": "{{itemName}}과(와) 모든 관련 콘텐츠가 삭제됩니다. 이 작업은 되돌릴 수 없습니다!",
+      "inputs": {
+        "confirmation": {
+          "placeholder": "삭제를 확인하려면 \"{{text}}\"을(를) 입력하세요",
+          "label": "삭제 확인"
+        }
+      },
+      "error": "항목 삭제 중 오류가 발생했습니다. 다시 시도하세요."
+    },
+    "searchFilters": "검색 필터",
+    "iconPicker": {
+      "title": "아이콘 선택",
+      "items": {
+        "icon": "아이콘",
+        "iconSet": "아이콘 세트"
+      },
+      "empty": {
+        "icon": {
+          "title": "아이콘 없음",
+          "description": "아이콘을 찾을 수 없습니다. 다른 키워드를 시도하세요."
+        }
+      }
+    },
+    "imagePicker": {
+      "title": "파일 선택",
+      "local": "로컬 이미지 업로드",
+      "url": "이미지 URL",
+      "pixabay": "Pixabay에서 다운로드",
+      "orPasteLink": "또는 이미지 링크 붙여넣기",
+      "inputs": {
+        "imageLink": "이미지 링크",
+        "imageType": "이미지 유형",
+        "imageCategory": "이미지 카테고리",
+        "imageColor": "이미지 색상",
+        "editorsChoice": "에디터 추천",
+        "prompt": "AI 프롬프트 텍스트"
+      },
+      "imageType": {
+        "all": "전체",
+        "photo": "사진",
+        "vector": "벡터",
+        "illustration": "일러스트"
+      },
+      "items": {
+        "pixabay": "Pixabay"
+      },
+      "empty": {
+        "result": {
+          "title": "결과 없음",
+          "description": "이미지를 찾을 수 없습니다. 다른 키워드를 시도하세요."
+        },
+        "pixabay": {
+          "title": "Pixabay 제공",
+          "description": "1,300만 개 이상의 고품질 무료 이미지를 검색하세요."
+        },
+        "noAPIKey": {
+          "title": "Pixabay API 키가 구성되지 않음",
+          "description": "이 기능을 사용하려면 API 키 볼트에 Pixabay API 키를 설정하세요."
+        },
+        "noOpenAIKey": {
+          "title": "OpenAI API 키가 구성되지 않음",
+          "description": "이 기능을 사용하려면 API 키 볼트에 OpenAI API 키를 설정하세요."
+        }
+      },
+      "ai": "AI 이미지 생성"
+    },
+    "colorPicker": {
+      "title": "색상 선택",
+      "modals": {
+        "morandiColorPalette": "모란디 색상 팔레트",
+        "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트",
+        "flatUiColors": "Flat UI 색상"
+      },
+      "buttons": {
+        "morandiColorPalette": "모란디 색상 팔레트",
+        "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트",
+        "flatUiColors": "Flat UI 색상"
+      }
+    },
+    "imagePreview": "이미지 미리보기",
+    "qrCodeScanner": "QR 코드 스캐너",
+    "viewImage": "이미지 보기"
+  },
+  "misc": {
+    "search": "{{item}} 검색...",
+    "notFound": {
+      "title": "이런! 여기에는 아무것도 없습니다",
+      "description": "찾고 계신 페이지를 찾을 수 없습니다. URL을 확인하고 다시 시도하세요."
+    },
+    "tipsAndTricks": "팁과 요령",
+    "loadingModule": "모듈 로딩 중...",
+    "deprecated": "더 이상 지원되지 않음",
+    "imageUpload": {
+      "local": "로컬 이미지 업로드",
+      "url": "이미지 URL",
+      "pixabay": "Pixabay에서 다운로드",
+      "orPasteLink": "또는 이미지 링크 붙여넣기",
+      "inputs": {
+        "imageLink": "이미지 링크",
+        "imageType": "이미지 유형",
+        "imageCategory": "이미지 카테고리",
+        "imageColor": "이미지 색상",
+        "editorsChoice": "에디터 추천"
+      },
+      "imageType": {
+        "all": "전체",
+        "photo": "사진",
+        "vector": "벡터",
+        "illustration": "일러스트"
+      },
+      "items": {
+        "pixabay": "Pixabay"
+      },
+      "empty": {
+        "result": {
+          "title": "결과 없음",
+          "description": "이미지를 찾을 수 없습니다. 다른 검색어를 시도하세요."
+        },
+        "pixabay": {
+          "title": "Pixabay 제공",
+          "description": "1,300만 개 이상의 고품질 무료 이미지를 검색하세요."
+        }
+      }
+    },
+    "dnd": {
+      "dropHere": "여기에 항목 드롭",
+      "dragAndDropToUpload": "드래그 앤 드롭 또는 클릭하여 업로드",
+      "or": "또는",
+      "buttons": {
+        "pasteFromClipboard": "클립보드에서 붙여넣기"
+      }
+    },
+    "buttons": {
+      "goBack": "돌아가기",
+      "reportBug": "버그 신고"
+    },
+    "colorPicker": {
+      "title": "색상 선택",
+      "modals": {
+        "morandiColorPalette": "모란디 색상 팔레트",
+        "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트"
+      },
+      "buttons": {
+        "morandiColorPalette": "모란디 색상 팔레트",
+        "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트"
+      }
+    },
+    "empty": {
+      "apiStatus": {
+        "title": "API에 연결할 수 없음",
+        "description": "네트워크 연결을 확인하고 다시 시도하세요. 개발자라면 서버가 제대로 실행 중인지 확인하세요."
+      }
+    },
+    "iconPicker": {
+      "items": {
+        "icon": "아이콘",
+        "iconSet": "아이콘 세트"
+      },
+      "empty": {
+        "icon": {
+          "title": "아이콘 없음",
+          "description": "아이콘을 찾을 수 없습니다. 다른 검색어를 시도하세요."
+        }
+      }
+    },
+    "locationDisabled": {
+      "description": "위치 입력이 현재 비활성화되어 있습니다. 이 기능을 활성화하려면 올바르게 구성된 Google Cloud API 키를 추가하세요. 자세한 내용은 다음을 참조하세요:",
+      "title": "사용 불가"
+    },
+    "dates": {
+      "months": {
+        "0": "1월",
+        "1": "2월",
+        "2": "3월",
+        "3": "4월",
+        "4": "5월",
+        "5": "6월",
+        "6": "7월",
+        "7": "8월",
+        "8": "9월",
+        "9": "10월",
+        "10": "11월",
+        "11": "12월"
+      },
+      "days": {
+        "0": "월요일",
+        "1": "화요일",
+        "2": "수요일",
+        "3": "목요일",
+        "4": "금요일",
+        "5": "토요일",
+        "6": "일요일"
+      }
+    },
+    "fieldRequired": "이 필드는 필수입니다.",
+    "invalidField": "유효하지 않은 필드입니다.",
+    "invalidColor": "유효하지 않은 색상입니다. #RRGGBB 형식의 유효한 16진수 값을 입력하세요.",
+    "invalidIcon": "유효하지 않은 아이콘입니다. <icon-set>:<icon-name> 형식의 유효한 Iconify 아이콘 식별자여야 합니다.",
+    "loadingUserData": "사용자 데이터 로딩 중...",
+    "invalidSelection": "유효하지 않은 선택입니다. 목록에서 유효한 옵션을 선택하세요.",
+    "fileInputSupportedFormat": "지원 형식: {{format}}",
+    "alert": {
+      "note": "참고",
+      "warning": "경고",
+      "caution": "주의",
+      "tip": "팁",
+      "important": "중요"
+    }
+  },
+  "sidebar": {
+    "buttons": {
+      "signOut": "로그아웃",
+      "accountSettings": "계정 설정"
+    },
+    "items": {
+      "module": "모듈"
+    },
+    "empty": {
+      "modules": {
+        "title": "모듈을 찾을 수 없음",
+        "description": "모듈 검색 조건을 조정해 보세요."
+      }
+    }
+  },
+  "fetch": {
+    "error": "서버에서 데이터를 가져오지 못했습니다",
+    "success": "야호! 항목 {{action}}에 성공했습니다!",
+    "failure": "아이고... 항목 {{action}}에 실패했습니다. 다시 시도하세요.",
+    "action": {
+      "create": "생성됨",
+      "update": "업데이트됨",
+      "delete": "삭제됨",
+      "rename": "이름 변경됨",
+      "pin": "고정됨",
+      "unpin": "고정 해제됨",
+      "archive": "보관됨",
+      "unarchive": "보관 해제됨",
+      "remove": "제거됨",
+      "add": "추가됨",
+      "save": "저장됨",
+      "public": "공개됨",
+      "private": "비공개됨",
+      "replace": "교체됨",
+      "clearMedium": "삭제됨",
+      "thumbnail": "썸네일 업데이트됨",
+      "generate": "생성됨",
+      "cleanedup": "정리됨",
+      "summarized": "요약됨",
+      "unlock": "잠금 해제됨",
+      "download": "다운로드됨",
+      "NASFilesReady": " 파일이 다운로드 준비되었습니다. NAS로 이동하세요.",
+      "addedToFavourites": "즐겨찾기에 추가됨",
+      "removedFromFavourites": "즐겨찾기에서 제거됨"
+    },
+    "redirected": "리디렉션됨",
+    "redirecting": "리디렉션 중...",
+    "unlock": "잠금 해제"
+  },
+  "auth": {
+    "header": "돌아오신 것을 환영합니다",
+    "desc": "로그인하여 인생 여정을 계속 기록하세요.",
+    "welcome": {
+      "header": "환영합니다!",
+      "desc": "계정을 만들어 더 나은 삶을 만들어 나가세요."
+    },
+    "sideImageDesc": {
+      "part1": "언젠가 당신은 이 세상을 떠날 것입니다",
+      "part2": "그러니 기억에 남을 삶을 살아가세요"
+    },
+    "or": "또는",
+    "buttons": {
+      "signIn": "로그인",
+      "proceed": "진행"
+    },
+    "inputs": {
+      "emailOrUsername": {
+        "label": "이메일 또는 사용자 이름",
+        "placeholder": "johndoe@gmail.com"
+      },
+      "email": {
+        "label": "이메일",
+        "placeholder": "johndoe@gmail.com"
+      },
+      "username": {
+        "label": "사용자 이름",
+        "placeholder": "johndoe"
+      },
+      "name": {
+        "label": "표시 이름",
+        "placeholder": "John Doe"
+      },
+      "password": {
+        "label": "비밀번호",
+        "placeholder": "비밀번호를 입력하세요"
+      },
+      "confirmPassword": {
+        "label": "비밀번호 확인",
+        "placeholder": "비밀번호를 다시 입력하세요"
+      }
+    },
+    "validation": {
+      "emailRequired": "이메일은 필수입니다",
+      "emailInvalid": "유효한 이메일 주소를 입력하세요",
+      "usernameRequired": "사용자 이름은 필수입니다",
+      "usernameTooShort": "사용자 이름은 최소 3자 이상이어야 합니다",
+      "usernameInvalid": "사용자 이름은 영문자, 숫자, 언더스코어만 사용할 수 있습니다",
+      "nameRequired": "이름은 필수입니다",
+      "passwordRequired": "비밀번호는 필수입니다",
+      "passwordTooShort": "비밀번호는 최소 8자 이상이어야 합니다",
+      "passwordMismatch": "비밀번호가 일치하지 않습니다"
+    },
+    "modals": {
+      "twoFA": {
+        "title": "이중 인증",
+        "description": "이전에 등록한 인증 앱에서 제공한 OTP를 입력하세요.",
+        "buttons": {
+          "useEmailOtp": "이메일 OTP 사용",
+          "useAuthApp": "인증 앱 사용"
+        },
+        "emailDescription": "계정과 연결된 이메일 주소를 입력하세요.",
+        "inputs": {
+          "email": "이메일 주소"
+        }
+      }
+    },
+    "orAuthenticateWith": "또는 다음으로 인증",
+    "messages": {
+      "otpSent": "계정과 연결된 경우 이메일 주소로 일회용 비밀번호가 전송되었습니다.",
+      "welcomeBack": "돌아오신 것을 환영합니다, {{name}}님!",
+      "userCreated": "계정이 성공적으로 생성되었습니다! LifeForge에 오신 것을 환영합니다.",
+      "invalidCredentials": "이메일 또는 비밀번호가 유효하지 않습니다. 다시 시도하세요.",
+      "invalidFields": "유효하지 않은 필드입니다. 유효한 이메일 주소와 비밀번호를 입력하세요.",
+      "quotaExceeded": "최대 시도 횟수에 도달했습니다. 나중에 다시 시도하세요.",
+      "unknownError": "알 수 없는 오류입니다. 나중에 다시 시도하세요.",
+      "invalidLoginAttempt": "유효하지 않은 로그인 시도입니다. 다시 시도하세요."
+    },
+    "qrLogin": {
+      "title": "스캔하여 로그인",
+      "description": "다른 기기를 사용하여 계정에 로그인하세요.",
+      "expired": "QR 코드가 만료되었습니다",
+      "clickToRefresh": "클릭하여 새로고침",
+      "approved": "로그인이 승인되었습니다! 리디렉션 중...",
+      "waiting": "승인 대기 중...",
+      "approvalTitle": "로그인 승인",
+      "approvalDescription": "기기가 귀하의 계정에 로그인을 요청하고 있습니다",
+      "browserInfo": "기기 정보",
+      "approve": "로그인 승인",
+      "deny": "거부",
+      "success": "로그인이 성공적으로 승인되었습니다",
+      "scanQRCode": "QR 코드를 스캔하여 로그인",
+      "invalidQR": "유효하지 않은 QR 코드",
+      "sessionNotFound": "세션을 찾을 수 없거나 만료되었습니다",
+      "alreadyApproved": "세션이 이미 승인되었습니다"
+    }
+  },
+  "vault": {
+    "vault": {
+      "lockedMessage": "볼트가 잠겼습니다",
+      "passwordRequired": "볼트를 해독하려면 마스터 비밀번호가 필요합니다.",
+      "unlocked": "볼트가 잠금 해제되었습니다",
+      "failedToUnlock": "볼트 잠금 해제에 실패했습니다",
+      "buttons": {
+        "unlock": "잠금 해제",
+        "recoverAccount": "계정 복구"
+      },
+      "createPassword": {
+        "title": "마스터 비밀번호 설정",
+        "desc": "볼트를 보호하기 위해 마스터 비밀번호를 설정하세요."
+      },
+      "inputs": {
+        "newPassword": "새 비밀번호",
+        "confirmPassword": "비밀번호 확인",
+        "masterPassword": "마스터 비밀번호"
+      },
+      "confirmSetNewPassword": {
+        "title": "마스터 비밀번호를 꼭 기억하세요!",
+        "desc": "이 마스터 비밀번호는 (현재로서는) 변경할 수 없습니다! 비밀번호를 잊어버리면 모든 것을 잃게 됩니다. 이 비밀번호는 해시되어 사용자 프로필에 저장되며, 해독할 수 없습니다. 볼트에 저장하는 데이터를 암호화하고 해독하는 데 사용됩니다."
+      }
+    },
+    "otp": {
+      "buttons": {
+        "request": "OTP 요청",
+        "resend": "OTP 재전송",
+        "verify": "OTP 확인",
+        "authByQR": "QR 코드로 인증"
+      },
+      "messages": {
+        "success": "OTP가 전송되었습니다! 이메일을 확인하세요.",
+        "failed": "OTP 요청에 실패했습니다",
+        "invalid": "OTP는 6자리 숫자여야 합니다",
+        "cooldown": "요청이 너무 빈번합니다. 나중에 다시 시도하세요",
+        "required": {
+          "title": "잠금 해제에 OTP 필요",
+          "desc": "보안 강화를 위해 이 모듈의 잠금을 해제하려면 OTP가 필요합니다. 아래 버튼을 클릭하여 OTP를 요청하세요."
+        },
+        "verify": {
+          "success": "OTP 확인 성공",
+          "failed": "OTP 확인 실패"
+        }
+      }
+    }
+  }
+}

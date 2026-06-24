@@ -1,0 +1,11 @@
+{
+  "name": "@lifeforge/lifeforge--lang-ko",
+  "version": "0.0.1",
+  "description": "Korean language support for LifeForge.",
+  "author": "melvinchia3636 <melvinchia623600@gmail.com>",
+  "lifeforge": {
+    "code": "ko",
+    "displayName": "한국어",
+    "icon": "circle-flags:kr"
+  }
+}

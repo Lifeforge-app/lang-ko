@@ -1,0 +1,30 @@
+{
+  "title": "대시보드",
+  "description": "모든 것을 더 흥미롭게 만드는 미션 컨트롤 센터.",
+  "widgets": {},
+  "modals": {
+    "manageWidgets": "위젯 관리"
+  },
+  "buttons": {
+    "manageCategories": "카테고리 관리",
+    "unlockLayout": "레이아웃 잠금 해제",
+    "manageWidgets": "위젯 관리",
+    "lockLayout": "레이아웃 잠금"
+  },
+  "empty": {
+    "welcome": {
+      "title": "LifeForge에 오신 것을 환영합니다!",
+      "description": "Forgistry에서 모듈을 설치하여 시작하세요."
+    },
+    "notFound": {
+      "title": "위젯을 찾을 수 없음",
+      "description": "찾고 계신 위젯은 존재하지 않습니다. 설치된 모듈을 확인하세요."
+    }
+  },
+  "messages": {
+    "editingLayout": "대시보드 레이아웃을 편집 중입니다",
+    "editingLayoutHint": "위젯을 드래그하여 배치를 조정하거나 각 위젯 오른쪽 하단의 작은 삼각형을 드래그하여 크기를 조정하세요"
+  },
+  "loading": "대시보드 로딩 중...",
+  "test": ""
+}

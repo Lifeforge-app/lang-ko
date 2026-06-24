@@ -1,0 +1,29 @@
+{
+  "title": "백업",
+  "description": "데이터베이스 백업을 관리합니다.",
+  "items": {
+    "backup": "백업"
+  },
+  "empty": {
+    "noBackups": {
+      "title": "백업을 찾을 수 없음",
+      "description": "사용 가능한 백업이 없습니다. 위의 버튼으로 새 백업을 생성하세요."
+    },
+    "toBeImplemented": {
+      "title": "재구현 예정",
+      "description": "백업 복원 기능이 곧 다시 추가될 예정입니다."
+    }
+  },
+  "modals": {
+    "createBackup": "새 백업 초기화"
+  },
+  "inputs": {
+    "backupName": {
+      "label": "백업 이름 (.zip으로 끝나야 함)",
+      "placeholder": "백업 이름 입력 (비워두면 자동 생성)"
+    }
+  },
+  "buttons": {
+    "startBackup": "백업 시작"
+  }
+}

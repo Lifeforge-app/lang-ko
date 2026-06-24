@@ -1,0 +1,50 @@
+{
+  "title": "API 키",
+  "description": "모듈에 필요한 모든 API 키를 관리합니다",
+  "lockedMessage": "API 키 구성 모듈이 잠겼습니다",
+  "passwordRequired": "API 키를 해독하려면 암호가 필요합니다",
+  "missing": {
+    "title": "API 키 누락",
+    "description": "하나 이상의 API 키가 누락되었습니다. API 키 구성 모듈에서 설정하세요",
+    "requiredKeysAre": "누락된 필수 API 키:"
+  },
+  "modals": {
+    "apiKey": {
+      "create": "API 키 생성",
+      "update": "API 키 업데이트"
+    },
+    "modulesRequired": {
+      "title": "필요한 모듈",
+      "totalModulesRequire": "총 {{count}}개의 모듈이 이 API 키를 필요로 합니다.",
+      "required": "필수",
+      "optional": "선택"
+    }
+  },
+  "buttons": {
+    "configApiKeys": "API 키 구성"
+  },
+  "inputs": {
+    "keyName": "키 이름",
+    "keyDescription": "키 설명",
+    "keyIcon": "키 아이콘",
+    "apiKey": "API 키",
+    "keyId": "키 ID",
+    "isExposable": "노출 가능",
+    "overrideKey": "키 재정의"
+  },
+  "items": {
+    "apiKey": "API 키"
+  },
+  "empty": {
+    "apiKeys": {
+      "title": "API 키 없음",
+      "description": "API 키를 찾을 수 없습니다. 아래 버튼을 클릭하여 새 API 키를 생성하세요"
+    }
+  },
+  "misc": {
+    "requiredBy": "필요 모듈: {{count}}개",
+    "lastUpdated": "마지막 업데이트: {{time}}",
+    "exposable": "노출 가능",
+    "internalOnly": "내부 전용"
+  }
+}

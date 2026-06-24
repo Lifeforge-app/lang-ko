@@ -1,0 +1,159 @@
+{
+  "title": "개인화",
+  "description": "당신만의 것으로! 지루한 시스템을 누가 원할까요?",
+  "themeSelector": {
+    "title": "테마",
+    "desc": "당신의 스타일에 맞는 테마를 선택하세요.",
+    "theme": {
+      "system": "시스템",
+      "light": "라이트",
+      "dark": "다크"
+    },
+    "customBgColor": "사용자 정의 배경색"
+  },
+  "themeColorSelector": {
+    "title": "테마 색상",
+    "desc": "인터페이스에 가장 잘 어울리는 색상을 선택하세요.",
+    "colors": {
+      "red": "레드",
+      "pink": "핑크",
+      "purple": "퍼플",
+      "deepPurple": "딥 퍼플",
+      "indigo": "인디고",
+      "blue": "블루",
+      "lightBlue": "라이트 블루",
+      "cyan": "시안",
+      "teal": "틸",
+      "green": "그린",
+      "lightGreen": "라이트 그린",
+      "lime": "라임",
+      "yellow": "옐로우",
+      "amber": "앰버",
+      "orange": "오렌지",
+      "deepOrange": "딥 오렌지",
+      "brown": "브라운",
+      "grey": "그레이",
+      "custom": "사용자 정의 색상"
+    }
+  },
+  "languageSelector": {
+    "title": "언어",
+    "desc": "원하는 언어를 선택하세요."
+  },
+  "bgTempSelector": {
+    "title": "배경 색온도",
+    "desc": "기분에 맞는 배경 색온도를 선택하세요.",
+    "cool": "쿨",
+    "warm": "웜",
+    "customBgTemp": "사용자 정의"
+  },
+  "fontFamily": {
+    "title": "글꼴 스타일",
+    "desc": "기호에 맞는 글꼴을 선택하세요",
+    "tooltip": "모든 글꼴에 대한 자세한 정보는 Google Fonts 웹사이트를 방문하세요.",
+    "tooltipTitle": "Powered by Google Fonts",
+    "tabs": {
+      "googleFonts": "Google Fonts",
+      "customFonts": "사용자 정의 글꼴"
+    },
+    "empty": {
+      "apiKey": {
+        "title": "Google Cloud API 키를 찾을 수 없음",
+        "description": "이 기능을 사용하려면 API 볼트에 Google Cloud API 키를 추가하세요."
+      },
+      "search": {
+        "title": "글꼴 패밀리를 찾을 수 없음",
+        "description": "주어진 검색어에 맞는 글꼴 패밀리를 찾을 수 없습니다. 다른 검색어를 시도하세요."
+      },
+      "customFont": {
+        "title": "사용자 정의 글꼴 없음",
+        "description": "아직 사용자 정의 글꼴을 업로드하지 않았습니다. 위의 버튼을 클릭하여 업로드하세요."
+      }
+    },
+    "inputs": {
+      "displayName": "표시 이름",
+      "fontFamily": "글꼴 패밀리",
+      "fontWeight": "글꼴 굵기",
+      "fontFile": "글꼴 파일"
+    },
+    "modals": {
+      "fontFamilySelector": "글꼴 패밀리 선택기",
+      "customFonts": {
+        "upload": "사용자 정의 글꼴 업로드",
+        "edit": "사용자 정의 글꼴 편집",
+        "delete": {
+          "title": "사용자 정의 글꼴 삭제",
+          "description": "이 사용자 정의 글꼴을 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다."
+        }
+      }
+    },
+    "buttons": {
+      "uploadButton": "사용자 정의 글꼴 업로드"
+    },
+    "items": {
+      "fontFamily": "글꼴 패밀리"
+    }
+  },
+  "fontScaleSelector": {
+    "title": "글꼴 크기",
+    "desc": "선택한 글꼴 패밀리에 맞는 글꼴 크기를 선택하세요."
+  },
+  "borderRadiusSelector": {
+    "title": "테두리 반경",
+    "desc": "인터페이스 전체의 모서리 둥글기를 조정합니다.",
+    "options": {
+      "none": "없음",
+      "small": "작게",
+      "default": "기본",
+      "medium": "중간",
+      "large": "크게",
+      "full": "최대"
+    }
+  },
+  "borderedSelector": {
+    "title": "테두리 있는 컴포넌트",
+    "desc": "UI 컴포넌트에 눈에 보이는 테두리를 활성화합니다."
+  },
+  "bgImageSelector": {
+    "title": "배경 이미지",
+    "desc": "배경 이미지를 업로드하거나 검색합니다",
+    "pixabayDisabled": {
+      "tooltip": "Pixabay에서 이미지를 검색하려면 API 볼트에 Pixabay API 키를 추가하세요. 자세한 내용은 다음을 참조하세요:"
+    },
+    "modals": {
+      "adjustBackground": {
+        "title": "배경 이미지 조정",
+        "modals": {
+          "adjustBackgroundImage": "배경 이미지 조정"
+        },
+        "columns": {
+          "blur": {
+            "title": "블러 효과",
+            "desc": "배경 이미지의 블러 수준을 조정합니다."
+          },
+          "brightness": {
+            "title": "밝기",
+            "desc": "배경 이미지의 밝기를 조정합니다."
+          },
+          "contrast": {
+            "title": "대비",
+            "desc": "배경 이미지의 대비를 조정합니다."
+          },
+          "saturation": {
+            "title": "채도",
+            "desc": "배경 이미지의 색상 강도를 조정합니다."
+          },
+          "overlayOpacity": {
+            "title": "오버레이 불투명도",
+            "desc": "배경 오버레이의 투명도를 조정합니다."
+          }
+        }
+      }
+    }
+  },
+  "inputs": {
+    "colorHex": "색상 Hex"
+  },
+  "notApplicable": "적용 불가",
+  "unsupportedModulesWarning": "다음 모듈은 선택한 언어를 지원하지 않습니다:"
+}
