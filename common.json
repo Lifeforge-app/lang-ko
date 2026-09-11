@@ -53,6 +53,11 @@
       "error": "항목 삭제 중 오류가 발생했습니다. 다시 시도하세요."
     },
     "searchFilters": "검색 필터",
+    "datePicker": {
+      "title": "날짜 선택",
+      "titleWithTime": "날짜 및 시간 선택",
+      "yearMonth": "연월 선택"
+    },
     "iconPicker": {
       "title": "아이콘 선택",
       "items": {
