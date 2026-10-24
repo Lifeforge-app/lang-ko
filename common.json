@@ -119,12 +119,27 @@
       "modals": {
         "morandiColorPalette": "모란디 색상 팔레트",
         "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트",
-        "flatUiColors": "Flat UI 색상"
+        "flatUiColors": "Flat UI 색상",
+        "chineseTraditionalColors": "중국 전통 색상"
       },
       "buttons": {
         "morandiColorPalette": "모란디 색상 팔레트",
         "tailwindCssColorPalette": "Tailwind CSS 색상 팔레트",
-        "flatUiColors": "Flat UI 색상"
+        "flatUiColors": "Flat UI 색상",
+        "chineseTraditionalColors": "중국 전통 색상"
+      },
+      "groups": {
+        "white": "흰색",
+        "orange": "주황색",
+        "pink": "분홍색",
+        "green": "초록색",
+        "cyan": "청록색",
+        "blue": "파란색",
+        "purple": "보라색",
+        "yellow": "노란색",
+        "red": "빨간색",
+        "black": "검은색",
+        "brown": "갈색"
       }
     },
     "imagePreview": "이미지 미리보기",
