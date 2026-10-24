@@ -7,5 +7,9 @@
     "code": "ko",
     "displayName": "한국어",
     "icon": "circle-flags:kr"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lifeforge-app/lang-ko.git"
   }
 }
