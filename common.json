@@ -1,6 +1,7 @@
 {
   "buttons": {
     "create": "생성",
+    "createAll": "모두 생성",
     "update": "업데이트",
     "edit": "편집",
     "rename": "이름 변경",
