@@ -3,16 +3,6 @@
   "description": "LifeForge 인스턴스를 위한 UI 기반 모듈 관리자",
   "category": "카테고리",
   "subsections": {
-    "modules": "모듈",
-    "categories": "카테고리"
-  },
-  "buttons": {
-    "uninstall": "제거",
-    "addTranslation": "번역 추가",
-    "addCategory": "카테고리 추가",
-    "add category": "카테고리 추가"
-  },
-  "subsectionTitleAndDesc": {
     "modules": {
       "title": "모듈",
       "description": "LifeForge 인스턴스의 모듈을 설치, 업데이트, 제거합니다"
@@ -21,6 +11,12 @@
       "title": "카테고리",
       "description": "사이드바 카테고리를 구성하고 재정렬하여 탐색을 사용자 정의합니다"
     }
+  },
+  "buttons": {
+    "uninstall": "제거",
+    "addTranslation": "번역 추가",
+    "addCategory": "카테고리 추가",
+    "add category": "카테고리 추가"
   },
   "items": {
     "category": "카테고리"

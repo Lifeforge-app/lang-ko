@@ -11,7 +11,15 @@
       "dateOfBirth": "생년월일",
       "twoFA": "이중 인증",
       "oauth": "OAuth 제공업체",
-      "scanToLogin": "스캔 로그인"
+      "scanToLogin": "스캔 로그인",
+      "smtpHost": "SMTP 호스트",
+      "smtpPort": "SMTP 포트",
+      "smtpSecure": "보안 연결",
+      "smtpUsername": "SMTP 사용자 이름",
+      "smtpPassword": "SMTP 비밀번호",
+      "smtpFromName": "보낸 사람 이름",
+      "smtpFromEmail": "보낸 사람 이메일",
+      "smtpActions": "저장 및 테스트"
     },
     "desc": {
       "profilePicture": "프로필 사진을 업로드하여 계정을 개인화하세요.",
@@ -22,7 +30,16 @@
       "dateOfBirth": "생년월일을 설정하면 깜짝 선물을 드립니다!",
       "twoFA": "시스템 로그인 시 이중 인증을 활성화합니다.",
       "oauth": "타사 로그인을 활성화하려면 OAuth 제공업체를 구성하세요.",
-      "scanToLogin": "인증된 기기에서 QR 코드를 스캔하여 로그인할 수 있도록 허용합니다."
+      "scanToLogin": "인증된 기기에서 QR 코드를 스캔하여 로그인할 수 있도록 허용합니다.",
+      "passwordReset": "계정 이메일로 비밀번호 재설정 링크를 보내 비밀번호를 변경합니다.",
+      "smtpHost": "이메일을 보내는 데 사용하는 SMTP 서버의 호스트 이름입니다.",
+      "smtpPort": "SMTP 서버가 수신 대기하는 포트이며 보통 587 또는 465입니다.",
+      "smtpSecure": "암시적 TLS를 활성화합니다(보통 포트 465). 포트 587의 STARTTLS에서는 끄세요.",
+      "smtpUsername": "SMTP 서버 인증에 사용하는 사용자 이름입니다.",
+      "smtpPassword": "SMTP 사용자 이름에 연결된 비밀번호입니다.",
+      "smtpFromName": "발신 이메일에 표시되는 보낸 사람 이름입니다.",
+      "smtpFromEmail": "발신 이메일의 보낸 사람으로 사용하는 이메일 주소입니다.",
+      "smtpActions": "SMTP 설정을 저장하거나 연결을 확인하기 위해 테스트 이메일을 보냅니다."
     },
     "empty": "설정되지 않음"
   },
@@ -55,11 +72,15 @@
     "oauthProvider": {
       "create": "OAuth 제공업체 추가",
       "update": "OAuth 제공업체 업데이트"
-    }
+    },
+    "testSmtp": "테스트 이메일 보내기"
   },
   "buttons": {
     "changePassword": "비밀번호 변경",
-    "configure": "구성"
+    "configure": "구성",
+    "save": "저장",
+    "sendResetEmail": "재설정 이메일 보내기",
+    "sendTestEmail": "테스트 이메일 보내기"
   },
   "inputs": {
     "dateOfBirth": "생년월일",
@@ -82,6 +103,39 @@
       "provider": "제공업체",
       "clientId": "클라이언트 ID",
       "clientSecret": "클라이언트 비밀"
+    },
+    "smtpHost": {
+      "label": "SMTP 호스트",
+      "placeholder": "smtp.example.com"
+    },
+    "smtpPort": {
+      "label": "SMTP 포트",
+      "placeholder": "587"
+    },
+    "smtpSecure": {
+      "label": "보안 연결 사용 (TLS/SSL)",
+      "description": "암시적 TLS를 활성화합니다(보통 포트 465). 포트 587의 STARTTLS에서는 끄세요."
+    },
+    "smtpUsername": {
+      "label": "사용자 이름",
+      "placeholder": "SMTP 사용자 이름 입력"
+    },
+    "smtpPassword": {
+      "label": "비밀번호",
+      "placeholder": "SMTP 비밀번호 입력",
+      "placeholderConfigured": "저장된 비밀번호를 유지하려면 비워 두세요"
+    },
+    "smtpFromName": {
+      "label": "보낸 사람 이름",
+      "placeholder": "LifeForge"
+    },
+    "smtpFromEmail": {
+      "label": "보낸 사람 이메일",
+      "placeholder": "noreply@example.com"
+    },
+    "testRecipient": {
+      "label": "받는 사람 이메일",
+      "placeholder": "받는 사람 이메일 주소 입력"
     }
   },
   "messages": {
@@ -92,6 +146,16 @@
     "oauth": {
       "changeConfirm": "OAuth 자격 증명을 변경하시겠습니까?",
       "changeAlert": "클라이언트 ID와 비밀을 업데이트하면 기존 항목이 대체됩니다. 이 작업은 되돌릴 수 없습니다."
+    },
+    "smtp": {
+      "saveSuccess": "SMTP 설정이 저장되었습니다.",
+      "saveError": "SMTP 설정 저장에 실패했습니다.",
+      "testSuccess": "테스트 이메일이 전송되었습니다.",
+      "testError": "테스트 이메일 전송에 실패했습니다."
+    },
+    "passwordReset": {
+      "sent": "비밀번호 재설정 링크가 계정 이메일로 전송되었습니다.",
+      "error": "비밀번호 재설정 이메일 전송에 실패했습니다."
     }
   },
   "misc": {
@@ -102,6 +166,15 @@
   },
   "tabs": {
     "personalInformation": "개인 정보",
-    "accountAndSecurity": "계정 및 보안"
+    "accountAndSecurity": "계정 및 보안",
+    "smtpConfiguration": "SMTP 설정"
+  },
+  "validation": {
+    "smtpHostRequired": "SMTP 호스트는 필수입니다",
+    "smtpPortInvalid": "포트는 1~65535 사이의 정수여야 합니다",
+    "smtpFromEmailRequired": "보낸 사람 이메일은 필수입니다",
+    "smtpFromEmailInvalid": "유효하지 않은 이메일 주소입니다",
+    "smtpRecipientRequired": "받는 사람 이메일은 필수입니다",
+    "smtpRecipientInvalid": "유효하지 않은 이메일 주소입니다"
   }
 }

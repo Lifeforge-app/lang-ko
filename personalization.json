@@ -74,7 +74,8 @@
       "displayName": "표시 이름",
       "fontFamily": "글꼴 패밀리",
       "fontWeight": "글꼴 굵기",
-      "fontFile": "글꼴 파일"
+      "fontFile": "글꼴 파일",
+      "previewText": "미리보기 텍스트"
     },
     "modals": {
       "fontFamilySelector": "글꼴 패밀리 선택기",
@@ -155,5 +156,9 @@
     "colorHex": "색상 Hex"
   },
   "notApplicable": "적용 불가",
-  "unsupportedModulesWarning": "다음 모듈은 선택한 언어를 지원하지 않습니다:"
+  "unsupportedModulesWarning": "다음 모듈은 선택한 언어를 지원하지 않습니다:",
+  "applyThemeToLoginSelector": {
+    "title": "로그인 페이지에 테마 적용",
+    "desc": "로그인 페이지에서 선택한 모양과 언어를 사용합니다."
+  }
 }
